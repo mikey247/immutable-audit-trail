@@ -1,0 +1,56 @@
+[
+  {
+    "id": "user-1234",
+    "name": "michaelumeokoli",
+    "email": "michaelumeokoli@gmail.com",
+    "password": "M!chgX9q7sT1"
+  },
+  {
+    "id": "user-2345",
+    "name": "janedoe",
+    "email": "data.ops@example.com",
+    "password": "Jd@2pL8wQv3"
+  },
+  {
+    "id": "user-5678",
+    "name": "johndoe",
+    "email": "johndoe@gmail.com",
+    "password": "JoHn#78kLm9"
+  },
+  {
+    "id": "user-2001",
+    "name": "dr.alex",
+    "email": "alex.lab@example.com",
+    "password": "DrA#2025xYz"
+  },
+  {
+    "id": "user-2002",
+    "name": "dr.singh",
+    "email": "singh.lab@example.com",
+    "password": "DrS!2025pqR"
+  },
+  {
+    "id": "user-3001",
+    "name": "protocol.owner",
+    "email": "protocols@example.com",
+    "password": "ProtOwn3r!21"
+  },
+  {
+    "id": "user-4001",
+    "name": "data.ops",
+    "email": "data.ops@example.com",
+    "password": "DataOps#58z"
+  },
+  {
+    "id": "user-4002",
+    "name": "qc.bot",
+    "email": "qc@example.com",
+    "password": "QCbot$T0ken"
+  },
+  {
+    "id": "user-5001",
+    "name": "study.coordinator",
+    "email": "study.coord@example.com",
+    "password": "StudyCoord!77"
+  }
+]
